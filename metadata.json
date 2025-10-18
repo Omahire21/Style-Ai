@@ -1,0 +1,8 @@
+{
+  "name": "AI Outfit Suggestor",
+  "description": "A smart, modern, and fashion-focused AI Outfit Suggestor App that helps users decide what to wear daily. Create a digital wardrobe, get AI-powered outfit recommendations based on weather, occasion, and mood, and discover style insights.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
